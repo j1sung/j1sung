@@ -19,25 +19,29 @@
 </div>
 -->
 ## 🧑‍💻 About Me
-게임 개발자를 목표로,<br>
-플레이어의 **몰입과 경험**을 디자인하고, 이를 **실제 플레이로 구현**해 나가는 과정을 즐깁니다.
+재미있는 게임은 플레이어의 **선택과 행동**이 즐거운 과정과 의미 있는 결과로 이어지고,<br>
+그 결과가 **다음 플레이를 기대하게 만드는** 게임이라고 생각합니다.
+
+그런 재미를 설계하고 실제 플레이로 구현하는 **게임 개발자**의 길을 걷고 있습니다.
 
 ## 🏛️ History
-`2020.02 ~ 재학 중` **단국대학교** 소프트웨어학과<br>
+`2020.02 ~ 재학 중` **단국대학교** 소프트웨어학과 · 2026 캡스톤 페스티벌 🥉 장려상<br>
 `2026.01.19 ~ 07.16` **Wanted 포텐업 게임 개발 트랙 4기** 수료 · 최종 프로젝트 🥉 장려상
 <hr>
 
 ## 📂 Game Projects
+<!--
 ### 🔄 Ongoing
 | 기간 | 프로젝트 | 기술 | 기여 |
 |:---:|---|---|---|
-| `2026.09 ~ 2026.11` | [**대학 졸작**](https://github.com/j1sung/DKU-EndGame) | Unreal · C++ | PM · 기획/레벨디자인 |
+-->
 
 | 연도 | 기간 | 프로젝트 | 기술 | 기여 |
 |:---:|:---:|---|---|---|
-| **2026** | `2026.06 ~ 07` | [**Pragmata_2P(모작/코옵 재해석)**](https://github.com/j1sung/Pragmata_2P_Clean) | Unreal · C++ | 기획/레벨디자인 · 적 AI 개발 |
-|  | `2026.05` | [**404: Tomorrow Not Found**](https://github.com/j1sung/Project_404/tree/dev) | Unreal · C++ | 기획/레벨디자인 · 적 AI 개발 |
-|  | `2026.03 ~ 04` | [GhostInTheCore](https://github.com/j1sung/GhostInTheCore) | Unreal · Blueprint | 1인 개발 |
+| **2026** | `2026.09 ~ 11` | [**ChickenFight(대학 졸작)**](https://github.com/j1sung/DKU-EndGame) | UE5 · C++ · Codex + MCP | PM · 기획/레벨디자인 |
+|  | `2026.06 ~ 07` | [**Pragmata_2P(모작/코옵 재해석)**](https://github.com/j1sung/Pragmata_2P_Clean) | UE5 · C++ · Codex + MCP | 기획/레벨디자인 · 적 AI 개발 |
+|  | `2026.05` | [**404: Tomorrow Not Found**](https://github.com/j1sung/Project_404/tree/dev) | UE5 · C++ | 기획/레벨디자인 · 적 AI 개발 |
+|  | `2026.03 ~ 04` | [GhostInTheCore](https://github.com/j1sung/GhostInTheCore) | UE5 · Blueprint | 1인 개발 |
 |  | `2026.03` | [ESCAPE](https://github.com/j1sung/ESCAPE) | C++ 콘솔 | 1인 개발 |
 |  | `2026.02` | [BlackWhite](https://github.com/j1sung/BlackWhite) | C++ 콘솔 | 1인 개발 |
 | **2025** | `2025.08 ~ 2026.01` | [**잇는다는 건**](https://github.com/j1sung/ReMake) | Unity · C# | 핵심 퍼즐/도감 시스템 개발 |
